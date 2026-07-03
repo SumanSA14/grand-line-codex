@@ -1,0 +1,1160 @@
+{
+ "attacks": [
+  {
+   "slug": "gomu-gomu-no-pistol",
+   "name": "Gomu Gomu no Pistol",
+   "character_slug": "luffy",
+   "style": "Gomu Gomu no Mi",
+   "description": "Luffy stretches his arm back and launches a powerful straight punch at the target.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "gomu-gomu-no-red-hawk",
+   "name": "Gomu Gomu no Red Hawk",
+   "character_slug": "luffy",
+   "style": "Busoshoku Haki",
+   "description": "A Haki-coated, fire-wreathed punch that ignites on impact from the friction of the stretched arm.",
+   "spoiler_chapter": 585
+  },
+  {
+   "slug": "gear-4-kong-gun",
+   "name": "Gear 4: Kong Gun",
+   "character_slug": "luffy",
+   "style": "Gear 4",
+   "description": "In Boundman form, Luffy compresses his Haki-hardened arm and fires a massive recoiling bullet-like punch.",
+   "spoiler_chapter": 784
+  },
+  {
+   "slug": "gear-5-bajrang-gun",
+   "name": "Gear 5: Bajrang Gun",
+   "character_slug": "luffy",
+   "style": "Gear 5",
+   "description": "Luffy inflates a fist to titanic size and slams it down with the might of the Sun God Nika.",
+   "spoiler_chapter": 1044
+  },
+  {
+   "slug": "santoryu-oni-giri",
+   "name": "Santoryu Oni Giri",
+   "character_slug": "zoro",
+   "style": "Santoryu",
+   "description": "Zoro crosses two swords and adds the mouth-held blade for a simultaneous three-way slashing rush past the enemy.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "asura",
+   "name": "Kyutoryu Asura",
+   "character_slug": "zoro",
+   "style": "Santoryu",
+   "description": "Zoro manifests a demonic nine-sword, three-headed apparition for an overwhelming multi-blade strike.",
+   "spoiler_chapter": 417
+  },
+  {
+   "slug": "king-of-hell",
+   "name": "Santoryu Ougi: King of Hell",
+   "character_slug": "zoro",
+   "style": "Santoryu",
+   "description": "Zoro channels the conquering will of Enma to wreathe his blades in black Haki for a devastating cut.",
+   "spoiler_chapter": 1010
+  },
+  {
+   "slug": "three-thousand-worlds",
+   "name": "Santoryu: Sanzen Sekai",
+   "character_slug": "zoro",
+   "style": "Santoryu",
+   "description": "Zoro spins his three swords at high speed before unleashing an immensely powerful crossing slash.",
+   "spoiler_chapter": 97
+  },
+  {
+   "slug": "happiness-punch",
+   "name": "Happiness Punch",
+   "character_slug": "nami",
+   "style": "Distraction",
+   "description": "Nami flashes her body to stun lecherous male opponents into a frozen daze.",
+   "spoiler_chapter": 213
+  },
+  {
+   "slug": "thunderbolt-tempo",
+   "name": "Thunderbolt Tempo",
+   "character_slug": "nami",
+   "style": "Clima-Tact",
+   "description": "Nami forms storm clouds with her Clima-Tact and calls down a lightning strike on the enemy.",
+   "spoiler_chapter": 213
+  },
+  {
+   "slug": "mirage-tempo",
+   "name": "Mirage Tempo",
+   "character_slug": "nami",
+   "style": "Clima-Tact",
+   "description": "Nami manipulates humid air to create mirage doubles of herself that confuse attackers.",
+   "spoiler_chapter": 213
+  },
+  {
+   "slug": "zeus-breeze-tempo",
+   "name": "Zeus Breeze Tempo",
+   "character_slug": "nami",
+   "style": "Clima-Tact",
+   "description": "Nami commands the cloud homie Zeus to deliver a massive concentrated thunderbolt.",
+   "spoiler_chapter": 911
+  },
+  {
+   "slug": "usopp-hissatsu-kayaku-boshi",
+   "name": "Hissatsu: Kayaku Boshi",
+   "character_slug": "usopp",
+   "style": "Sogeking Slingshot",
+   "description": "Usopp fires a gunpowder star from his slingshot that bursts into a fiery explosion on impact.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "hissatsu-firebird-star",
+   "name": "Hissatsu: Firebird Star",
+   "character_slug": "usopp",
+   "style": "Sogeking Slingshot",
+   "description": "Usopp launches a flaming phoenix-shaped projectile from Kabuto to scorch the target.",
+   "spoiler_chapter": 367
+  },
+  {
+   "slug": "midori-boshi-devil",
+   "name": "Midori Boshi: Devil",
+   "character_slug": "usopp",
+   "style": "Pop Green",
+   "description": "Usopp plants a Pop Green that sprouts a giant carnivorous plant to bite and seize the enemy.",
+   "spoiler_chapter": 601
+  },
+  {
+   "slug": "diable-jambe",
+   "name": "Diable Jambe",
+   "character_slug": "sanji",
+   "style": "Black Leg",
+   "description": "Sanji spins to superheat his leg until it glows red-hot, setting kicks ablaze with searing power.",
+   "spoiler_chapter": 386
+  },
+  {
+   "slug": "ifrit-jambe",
+   "name": "Ifrit Jambe",
+   "character_slug": "sanji",
+   "style": "Black Leg",
+   "description": "An evolved Diable Jambe burning with blue flames hot enough to melt and incinerate foes.",
+   "spoiler_chapter": 1030
+  },
+  {
+   "slug": "sanji-mouton-shot",
+   "name": "Mouton Shot",
+   "character_slug": "sanji",
+   "style": "Black Leg",
+   "description": "Sanji delivers an immensely powerful single full-body kick that sends opponents flying.",
+   "spoiler_chapter": 233
+  },
+  {
+   "slug": "sanji-collier-shoot",
+   "name": "Collier Shoot",
+   "character_slug": "sanji",
+   "style": "Black Leg",
+   "description": "Sanji snaps a swift kick to the opponent's neck from a standing pivot.",
+   "spoiler_chapter": 44
+  },
+  {
+   "slug": "chopper-kokutei-roseo",
+   "name": "Kokutei Roseo",
+   "character_slug": "chopper",
+   "style": "Rumble Ball / Transformation",
+   "description": "In Heavy Point Chopper strikes with both hooves leaving a cherry-blossom-shaped imprint of force.",
+   "spoiler_chapter": 192
+  },
+  {
+   "slug": "chopper-roseo-colonnade",
+   "name": "Roseo Colonnade",
+   "character_slug": "chopper",
+   "style": "Monster Point",
+   "description": "In Monster Point Chopper unleashes a barrage of giant hoof strikes with overwhelming brute strength.",
+   "spoiler_chapter": 545
+  },
+  {
+   "slug": "chopper-arm-point",
+   "name": "Kung Fu Point",
+   "character_slug": "chopper",
+   "style": "Transformation",
+   "description": "Chopper takes a muscular martial-arts form to deliver rapid powerful punches.",
+   "spoiler_chapter": 594
+  },
+  {
+   "slug": "robin-clutch",
+   "name": "Treinta Fleur: Clutch",
+   "character_slug": "robin",
+   "style": "Hana Hana",
+   "description": "Robin sprouts arms across the enemy's back to grip and violently snap their spine backward.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "robin-mil-fleur-gigantesco-mano",
+   "name": "Mil Fleur: Gigantesco Mano",
+   "character_slug": "robin",
+   "style": "Hana Hana",
+   "description": "Robin blooms countless arms into a single colossal pair of hands to crush her foes.",
+   "spoiler_chapter": 419
+  },
+  {
+   "slug": "robin-cuatro-mano-clutch",
+   "name": "Cuatro Mano: Clutch",
+   "character_slug": "robin",
+   "style": "Hana Hana",
+   "description": "Robin sprouts a chain of four giant arms to bend and break the target's body.",
+   "spoiler_chapter": 419
+  },
+  {
+   "slug": "robin-demonio-fleur",
+   "name": "Demonio Fleur",
+   "character_slug": "robin",
+   "style": "Hana Hana",
+   "description": "A post-timeskip technique sprouting a giant demonic dark-fleshed body to overpower opponents.",
+   "spoiler_chapter": 601
+  },
+  {
+   "slug": "franky-radical-beam",
+   "name": "Franky Radical Beam",
+   "character_slug": "franky",
+   "style": "Cyborg",
+   "description": "Franky fires a concentrated laser beam from his abdomen's converted cola energy.",
+   "spoiler_chapter": 601
+  },
+  {
+   "slug": "franky-coup-de-vent",
+   "name": "Coup de Vent",
+   "character_slug": "franky",
+   "style": "Cyborg",
+   "description": "Franky blasts a massive shockwave of compressed air from his forearm cannon.",
+   "spoiler_chapter": 350
+  },
+  {
+   "slug": "franky-weapons-left",
+   "name": "Weapons Left",
+   "character_slug": "franky",
+   "style": "Cyborg",
+   "description": "Franky opens his left forearm to unleash a barrage of missiles and projectiles.",
+   "spoiler_chapter": 601
+  },
+  {
+   "slug": "franky-iron-pirate-radical-beam",
+   "name": "General Franky: Iron Pirate",
+   "character_slug": "franky",
+   "style": "Cyborg (Mecha)",
+   "description": "Piloting the giant battle robot, Franky fires the massive Iron Pirate beam at the enemy.",
+   "spoiler_chapter": 689
+  },
+  {
+   "slug": "brook-hanauta-sancho-yahazu-giri",
+   "name": "Hanauta Sancho: Yahazu Giri",
+   "character_slug": "brook",
+   "style": "Soul Solid Kenjutsu",
+   "description": "Brook dashes past the enemy with a humming three-step draw-slash before sheathing his blade.",
+   "spoiler_chapter": 443
+  },
+  {
+   "slug": "brook-soul-parade",
+   "name": "Soul Parade",
+   "character_slug": "brook",
+   "style": "Soul Solid Kenjutsu",
+   "description": "Brook channels chilling soul power to deliver a flurry of freezing slashes.",
+   "spoiler_chapter": 655
+  },
+  {
+   "slug": "brook-gavotte-bond-en-avant",
+   "name": "Gavotte Bond en Avant",
+   "character_slug": "brook",
+   "style": "Soul Solid Kenjutsu",
+   "description": "Brook launches his lightweight body forward like a piercing thrust toward the enemy.",
+   "spoiler_chapter": 443
+  },
+  {
+   "slug": "jinbe-fish-man-karate-gosenmaigawara-seiken",
+   "name": "Gosenmaigawara Seiken",
+   "character_slug": "jinbe",
+   "style": "Fish-Man Karate",
+   "description": "Jinbe delivers a punch with the destructive force of five thousand roof tiles.",
+   "spoiler_chapter": 569
+  },
+  {
+   "slug": "jinbe-karakusagawara-seiken",
+   "name": "Karakusagawara Seiken",
+   "character_slug": "jinbe",
+   "style": "Fish-Man Karate",
+   "description": "A spiraling Fish-Man Karate punch that drills through the target with crushing force.",
+   "spoiler_chapter": 569
+  },
+  {
+   "slug": "jinbe-uchimizu",
+   "name": "Buraikan / Uchimizu",
+   "character_slug": "jinbe",
+   "style": "Fish-Man Karate",
+   "description": "Jinbe manipulates water as a weapon, firing pressurized blasts or palm strikes through the air.",
+   "spoiler_chapter": 569
+  },
+  {
+   "slug": "law-room",
+   "name": "Room",
+   "character_slug": "law",
+   "style": "Ope Ope",
+   "description": "Law generates a spherical space within which he can freely manipulate everything inside.",
+   "spoiler_chapter": 505
+  },
+  {
+   "slug": "law-shambles",
+   "name": "Shambles",
+   "character_slug": "law",
+   "style": "Ope Ope",
+   "description": "Within his Room, Law instantly swaps the positions of objects, people, or body parts.",
+   "spoiler_chapter": 505
+  },
+  {
+   "slug": "law-gamma-knife",
+   "name": "Gamma Knife",
+   "character_slug": "law",
+   "style": "Ope Ope",
+   "description": "Law thrusts a concentrated blade of force into a foe, devastating their internal organs.",
+   "spoiler_chapter": 699
+  },
+  {
+   "slug": "law-k-room-shock-wille",
+   "name": "K-Room: Shock Wille",
+   "character_slug": "law",
+   "style": "Ope Ope (Awakening)",
+   "description": "With his awakened powers Law coats objects in Room and detonates an internal organ-rupturing shock.",
+   "spoiler_chapter": 1041
+  },
+  {
+   "slug": "kid-repel",
+   "name": "Repel",
+   "character_slug": "kid",
+   "style": "Jiki Jiki",
+   "description": "Kid uses his magnetism to violently push away or hurl large metal objects at enemies.",
+   "spoiler_chapter": 795
+  },
+  {
+   "slug": "kid-punk-gibson",
+   "name": "Punk Gibson",
+   "character_slug": "kid",
+   "style": "Jiki Jiki",
+   "description": "Kid attaches scrap metal to his arm forming a giant fist to smash the opponent.",
+   "spoiler_chapter": 925
+  },
+  {
+   "slug": "kid-damned-punk",
+   "name": "Damned Punk",
+   "character_slug": "kid",
+   "style": "Jiki Jiki (Awakening)",
+   "description": "Kid assembles a colossal Haki-infused metal hand to crush and electrocute his target.",
+   "spoiler_chapter": 1019
+  },
+  {
+   "slug": "killer-mowing-fate",
+   "name": "Mowing Fate",
+   "character_slug": "killer",
+   "style": "Hakata Kenpo",
+   "description": "Killer spins his bladed scythe-gauntlets at high speed to shred the enemy in a whirlwind of cuts.",
+   "spoiler_chapter": 1009
+  },
+  {
+   "slug": "killer-wild-rumble",
+   "name": "Wild Rumble",
+   "character_slug": "killer",
+   "style": "Hakata Kenpo",
+   "description": "Killer flails his rotating blades in an unpredictable spinning assault.",
+   "spoiler_chapter": 1009
+  },
+  {
+   "slug": "ace-hiken",
+   "name": "Hiken",
+   "character_slug": "ace",
+   "style": "Mera Mera",
+   "description": "Ace launches a massive column of fire shaped like a giant flaming fist at his target.",
+   "spoiler_chapter": 159
+  },
+  {
+   "slug": "ace-dai-enkai-entei",
+   "name": "Dai Enkai: Entei",
+   "character_slug": "ace",
+   "style": "Mera Mera",
+   "description": "Ace compresses his flames into a small intensely hot sphere that explodes into an inferno.",
+   "spoiler_chapter": 159
+  },
+  {
+   "slug": "ace-juujika",
+   "name": "Juujika",
+   "character_slug": "ace",
+   "style": "Mera Mera",
+   "description": "Ace forms a cross-shaped blast of fire to strike the enemy.",
+   "spoiler_chapter": 159
+  },
+  {
+   "slug": "sabo-ryu-no-kagizume",
+   "name": "Ryu no Kagizume",
+   "character_slug": "sabo",
+   "style": "Ryusoken",
+   "description": "Sabo strikes with a claw-like dragon's-talon blow channeling his fighting style's destructive force.",
+   "spoiler_chapter": 731
+  },
+  {
+   "slug": "sabo-hiken",
+   "name": "Hiken",
+   "character_slug": "sabo",
+   "style": "Mera Mera",
+   "description": "Having inherited the Mera Mera no Mi, Sabo unleashes a giant fist of flame like Ace before him.",
+   "spoiler_chapter": 792
+  },
+  {
+   "slug": "sabo-ryuo-soen-ryu",
+   "name": "Ryuo: Dragon Claw Fist",
+   "character_slug": "sabo",
+   "style": "Ryusoken",
+   "description": "Sabo combines Ryusoken with Haki to deliver an explosive dragon-clawed melting strike.",
+   "spoiler_chapter": 1015
+  },
+  {
+   "slug": "marco-blue-flames",
+   "name": "Phoenix Blue Flames",
+   "character_slug": "marco",
+   "style": "Tori Tori (Phoenix)",
+   "description": "Marco cloaks himself in regenerative blue flames of resurrection to attack and instantly heal.",
+   "spoiler_chapter": 553
+  },
+  {
+   "slug": "marco-brand",
+   "name": "Brand",
+   "character_slug": "marco",
+   "style": "Tori Tori (Phoenix)",
+   "description": "Marco strikes with talons or kicks wreathed in his searing blue phoenix flames.",
+   "spoiler_chapter": 553
+  },
+  {
+   "slug": "oden-togen-totsuka",
+   "name": "Togen Totsuka",
+   "character_slug": "kozuki-oden",
+   "style": "Nitoryu (Oden Nitoryu)",
+   "description": "Oden unleashes a powerful blossoming slash with Enma that left scars on Kaido.",
+   "spoiler_chapter": 972
+  },
+  {
+   "slug": "oden-goki-juppo",
+   "name": "Oden Nitoryu: Goki Juppo",
+   "character_slug": "kozuki-oden",
+   "style": "Nitoryu (Oden Nitoryu)",
+   "description": "Oden delivers ten ferocious simultaneous slashes with his dual blades Enma and Ame no Habakiri.",
+   "spoiler_chapter": 972
+  },
+  {
+   "slug": "oden-paradise-totsuka",
+   "name": "Paradise Totsuka",
+   "character_slug": "kozuki-oden",
+   "style": "Nitoryu (Oden Nitoryu)",
+   "description": "Oden's mightiest slash, a massive crescent strike capable of wounding Kaido.",
+   "spoiler_chapter": 1001
+  },
+  {
+   "slug": "rayleigh-haoshoku-haki",
+   "name": "Haoshoku Haki Burst",
+   "character_slug": "rayleigh",
+   "style": "Conqueror's Haki",
+   "description": "Rayleigh unleashes Conqueror's Haki to instantly knock out swaths of weaker opponents.",
+   "spoiler_chapter": 501
+  },
+  {
+   "slug": "rayleigh-busoshoku-coating",
+   "name": "Busoshoku Haki Strike",
+   "character_slug": "rayleigh",
+   "style": "Kenjutsu / Haki",
+   "description": "Rayleigh coats his blade in armament Haki to cut down even logia and powerful foes.",
+   "spoiler_chapter": 510
+  },
+  {
+   "slug": "yamato-narikabura",
+   "name": "Narikabura",
+   "character_slug": "yamato",
+   "style": "Kanabo / Ice Oni",
+   "description": "Yamato swings the kanabo to fire a whistling ice-arrow projectile shaped like a hued bolt.",
+   "spoiler_chapter": 1024
+  },
+  {
+   "slug": "yamato-hyoso",
+   "name": "Hyoso",
+   "character_slug": "yamato",
+   "style": "Inu Inu (Okuchi no Makami)",
+   "description": "Yamato gathers cold breath and exhales a freezing ice blast at the enemy.",
+   "spoiler_chapter": 1024
+  },
+  {
+   "slug": "yamato-thunder-bagua",
+   "name": "Raimei Hakke",
+   "character_slug": "yamato",
+   "style": "Kanabo / Haki",
+   "description": "Yamato delivers a thunderous Haki-charged eight-trigram club strike, mirroring Kaido's signature blow.",
+   "spoiler_chapter": 1024
+  },
+  {
+   "slug": "smoker-white-blow",
+   "name": "White Blow",
+   "character_slug": "smoker",
+   "style": "Moku Moku",
+   "description": "Smoker thrusts a dense fist of smoke that strikes with surprising blunt force.",
+   "spoiler_chapter": 98
+  },
+  {
+   "slug": "smoker-white-snake",
+   "name": "White Snake",
+   "character_slug": "smoker",
+   "style": "Moku Moku",
+   "description": "Smoker transforms his smoke into a serpentine coil to seize and constrict his target.",
+   "spoiler_chapter": 98
+  },
+  {
+   "slug": "smoker-white-out",
+   "name": "White Out",
+   "character_slug": "smoker",
+   "style": "Moku Moku",
+   "description": "Smoker floods the area with a thick cloud of smoke to envelop and pursue fleeing enemies.",
+   "spoiler_chapter": 100
+  },
+  {
+   "slug": "koby-marine-rokushiki-soru",
+   "name": "Soru",
+   "character_slug": "koby",
+   "style": "Rokushiki",
+   "description": "Koby uses the Marine speed technique to move in a near-instant burst toward his target.",
+   "spoiler_chapter": 1088
+  },
+  {
+   "slug": "koby-color-of-observation",
+   "name": "Kenbunshoku Haki",
+   "character_slug": "koby",
+   "style": "Observation Haki",
+   "description": "Koby's heightened observation Haki lets him sense danger and predict movements on the battlefield.",
+   "spoiler_chapter": 580
+  },
+  {
+   "slug": "shima-uta",
+   "name": "Shima-Uta (rumored Conqueror-class swing)",
+   "character_slug": "roger",
+   "style": "Swordsmanship / Haki",
+   "description": "Gol D. Roger wields Ace (his sword) with overwhelming Haoshoku and Busoshoku Haki, shown clashing on equal footing with Whitebeard's quakes.",
+   "spoiler_chapter": 960
+  },
+  {
+   "slug": "roger-divine-departure",
+   "name": "Divine Departure (Gura clash)",
+   "character_slug": "roger",
+   "style": "Swordsmanship / Haki",
+   "description": "Roger's empowered sword strike collides with Whitebeard's air-cracking quake, splitting the sky in their legendary duel.",
+   "spoiler_chapter": 966
+  },
+  {
+   "slug": "gura-gura-quake",
+   "name": "Shima Yurashi / Island Quake",
+   "character_slug": "whitebeard",
+   "style": "Gura Gura no Mi (Tremor-Tremor Fruit)",
+   "description": "Whitebeard grips the air and cracks it like glass, generating earthquakes powerful enough to tilt and shatter islands.",
+   "spoiler_chapter": 552
+  },
+  {
+   "slug": "kaishin",
+   "name": "Kaishin (Sea Splitter)",
+   "character_slug": "whitebeard",
+   "style": "Gura Gura no Mi (Tremor-Tremor Fruit)",
+   "description": "He punches the sea itself, splitting the ocean and hurling a devastating tremor-charged tsunami at his enemies.",
+   "spoiler_chapter": 565
+  },
+  {
+   "slug": "boro-breath",
+   "name": "Boro Breath",
+   "character_slug": "kaido",
+   "style": "Uo Uo no Mi, Model: Seiryu (Azure Dragon)",
+   "description": "Kaido exhales a searing blast of superheated flame-breath from his dragon form, leveling everything in its path.",
+   "spoiler_chapter": 1001
+  },
+  {
+   "slug": "thunder-bagua",
+   "name": "Raimei Hakke (Thunder Bagua)",
+   "character_slug": "kaido",
+   "style": "Conqueror's Haki-imbued kanabo",
+   "description": "He swings his kanabo with overwhelming force into eight directions, a single blow that nearly felled Luffy in one strike.",
+   "spoiler_chapter": 1010
+  },
+  {
+   "slug": "kaido-blast-breath",
+   "name": "Blast Breath",
+   "character_slug": "kaido",
+   "style": "Uo Uo no Mi, Model: Seiryu (Azure Dragon)",
+   "description": "From dragon form he fires concentrated heat beams from his mouth that pierce and incinerate targets at range.",
+   "spoiler_chapter": 1037
+  },
+  {
+   "slug": "tatsumaki",
+   "name": "Tatsumaki (Dragon Twister)",
+   "character_slug": "kaido",
+   "style": "Uo Uo no Mi, Model: Seiryu (Azure Dragon)",
+   "description": "Kaido conjures slicing wind-scythe tornadoes by flying in circles, shredding enemies caught in the vortex.",
+   "spoiler_chapter": 1003
+  },
+  {
+   "slug": "maser-cannon",
+   "name": "Maser (Soul Pocus / cloud-empowered strikes)",
+   "character_slug": "big-mom",
+   "style": "Soru Soru no Mi (Soul-Soul) with homies Zeus, Prometheus, Napoleon",
+   "description": "Big Mom channels her stolen-soul homies into combat, riding the storm cloud Zeus and the sun Prometheus.",
+   "spoiler_chapter": 946
+  },
+  {
+   "slug": "ikoku-sovereignty",
+   "name": "Ikoku Sovereignty",
+   "character_slug": "big-mom",
+   "style": "Soru Soru no Mi with Napoleon (sword) and Zeus",
+   "description": "Wielding the bicorne-blade Napoleon charged by Zeus's lightning, she delivers an immense Haki-imbued slashing shockwave.",
+   "spoiler_chapter": 1010
+  },
+  {
+   "slug": "prometheus-hahaba",
+   "name": "Hahaba (Prometheus fire blast)",
+   "character_slug": "big-mom",
+   "style": "Soru Soru no Mi with Prometheus (sun homie)",
+   "description": "She hurls and detonates the living sun Prometheus into a colossal fireball that engulfs her target.",
+   "spoiler_chapter": 1010
+  },
+  {
+   "slug": "soul-pocus",
+   "name": "Soul Pocus",
+   "character_slug": "big-mom",
+   "style": "Soru Soru no Mi (Soul-Soul Fruit)",
+   "description": "Big Mom rips the lifespan out of anyone who fears her, feeding the harvested souls into objects and her homies.",
+   "spoiler_chapter": 845
+  },
+  {
+   "slug": "divine-departure-shanks",
+   "name": "Kamusari (Divine Departure)",
+   "character_slug": "shanks",
+   "style": "Swordsmanship (Gryphon) / Haoshoku Haki",
+   "description": "Shanks unleashes a sky-splitting Conqueror's-Haki-clad slash powerful enough to gut an enemy fleet in a single stroke.",
+   "spoiler_chapter": 1079
+  },
+  {
+   "slug": "shanks-haoshoku-clash",
+   "name": "Conqueror's Haki Clash",
+   "character_slug": "shanks",
+   "style": "Haoshoku Haki / Swordsmanship",
+   "description": "His mere arrival and willpower split the sky at Marineford, halting the war with overwhelming Conqueror's Haki.",
+   "spoiler_chapter": 579
+  },
+  {
+   "slug": "yami-kurouzu",
+   "name": "Kurouzu (Black Vortex)",
+   "character_slug": "blackbeard",
+   "style": "Yami Yami no Mi (Dark-Dark Fruit)",
+   "description": "Blackbeard generates a darkness vortex that drags everything into a crushing gravity-like void, nullifying nearby fruit powers on touch.",
+   "spoiler_chapter": 441
+  },
+  {
+   "slug": "liberation",
+   "name": "Black Hole / Liberation",
+   "character_slug": "blackbeard",
+   "style": "Yami Yami no Mi (Dark-Dark Fruit)",
+   "description": "He swallows targets into the consuming darkness then spits back the rubble as a destructive release.",
+   "spoiler_chapter": 442
+  },
+  {
+   "slug": "gura-gura-blackbeard",
+   "name": "Gura Gura Quake (stolen)",
+   "character_slug": "blackbeard",
+   "style": "Gura Gura no Mi (Tremor-Tremor Fruit)",
+   "description": "After stealing Whitebeard's power, Blackbeard cracks the air to unleash earthquakes alongside his darkness.",
+   "spoiler_chapter": 577
+  },
+  {
+   "slug": "muggy-ball",
+   "name": "Muggy Ball",
+   "character_slug": "buggy",
+   "style": "Bara Bara no Mi (Chop-Chop Fruit)",
+   "description": "Buggy compresses air into a cannonball-like sphere from his floating hand and launches it as an explosive projectile.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "bara-bara-cannon",
+   "name": "Bara Bara Ho (Chop-Chop Cannon)",
+   "character_slug": "buggy",
+   "style": "Bara Bara no Mi (Chop-Chop Fruit)",
+   "description": "He splits his body apart and sends his dagger-wielding hands flying through the air to attack from unexpected angles.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "mochi-tsuki",
+   "name": "Mochi Tsuki (Mochi Pounding)",
+   "character_slug": "katakuri",
+   "style": "Mochi Mochi no Mi (special Paramecia)",
+   "description": "Katakuri hardens mochi into a massive armored fist and pounds his opponent with a crushing close-range blow.",
+   "spoiler_chapter": 883
+  },
+  {
+   "slug": "buzz-cut-mochi",
+   "name": "Zan Giri Mochi",
+   "character_slug": "katakuri",
+   "style": "Mochi Mochi no Mi (special Paramecia)",
+   "description": "He forms countless mochi spear-spikes from the ground and around himself, impaling enemies from all directions.",
+   "spoiler_chapter": 884
+  },
+  {
+   "slug": "power-mochi",
+   "name": "Yashi Gatana Mochi (mochi blades)",
+   "character_slug": "katakuri",
+   "style": "Mochi Mochi no Mi with Kenbunshoku Haki",
+   "description": "Katakuri shapes mochi into bladed limbs and trident-like weapons, fighting while using future-sight to predict every move.",
+   "spoiler_chapter": 864
+  },
+  {
+   "slug": "king-wildfire",
+   "name": "Wildfire / Flame Lance",
+   "character_slug": "king",
+   "style": "Ryu Ryu no Mi, Model: Pteranodon (Lunarian flames)",
+   "description": "King ignites his Lunarian back-flames and dives as a blazing pteranodon, searing foes with fire-clad strikes.",
+   "spoiler_chapter": 1034
+  },
+  {
+   "slug": "king-flap",
+   "name": "Tobu (Pteranodon dive)",
+   "character_slug": "king",
+   "style": "Ryu Ryu no Mi, Model: Pteranodon",
+   "description": "He transforms into a pteranodon and delivers high-speed aerial slicing tail and beak strikes from above.",
+   "spoiler_chapter": 1023
+  },
+  {
+   "slug": "queen-brachio-bomber",
+   "name": "Brachio Bomber",
+   "character_slug": "queen",
+   "style": "Ryu Ryu no Mi, Model: Brachiosaurus (cyborg)",
+   "description": "Queen stretches his long brachiosaurus neck and slams the heavy head down onto opponents like a wrecking ball.",
+   "spoiler_chapter": 995
+  },
+  {
+   "slug": "queen-fire-blaster",
+   "name": "Cyborg Beam / Fire Blaster",
+   "character_slug": "queen",
+   "style": "Cyborg modifications / Ryu Ryu no Mi",
+   "description": "Using his cyborg body he fires energy beams and detachable rocket-fists at range during combat.",
+   "spoiler_chapter": 995
+  },
+  {
+   "slug": "jack-mammoth-stomp",
+   "name": "Mammoth Trample",
+   "character_slug": "jack",
+   "style": "Zou Zou no Mi, Model: Mammoth (Ancient Zoan)",
+   "description": "Jack transforms into a colossal mammoth and tramples and gores everything underfoot with his massive tusks.",
+   "spoiler_chapter": 920
+  },
+  {
+   "slug": "jack-tusk-swing",
+   "name": "Tusk Swing",
+   "character_slug": "jack",
+   "style": "Zou Zou no Mi, Model: Mammoth (Ancient Zoan)",
+   "description": "He swings his enormous tusks and trunk to bludgeon and hurl opponents with raw mammoth strength.",
+   "spoiler_chapter": 920
+  },
+  {
+   "slug": "overheat",
+   "name": "Overheat",
+   "character_slug": "doflamingo",
+   "style": "Ito Ito no Mi (String-String Fruit)",
+   "description": "Doflamingo whips a glowing, friction-heated string-whip that slices and burns through his target.",
+   "spoiler_chapter": 783
+  },
+  {
+   "slug": "birdcage",
+   "name": "Birdcage (Torikago)",
+   "character_slug": "doflamingo",
+   "style": "Ito Ito no Mi (String-String Fruit)",
+   "description": "He spreads razor-sharp strings across an entire city to form an inescapable shrinking cage that shreds anyone inside.",
+   "spoiler_chapter": 750
+  },
+  {
+   "slug": "god-thread",
+   "name": "God Thread (Goddo Suredo)",
+   "character_slug": "doflamingo",
+   "style": "Ito Ito no Mi with Busoshoku Haki",
+   "description": "Doflamingo launches five hardened needle-like string spears that pierce clean through buildings and bodies.",
+   "spoiler_chapter": 784
+  },
+  {
+   "slug": "parasite",
+   "name": "Parasite",
+   "character_slug": "doflamingo",
+   "style": "Ito Ito no Mi (String-String Fruit)",
+   "description": "He attaches strings to a victim to puppet their body against their will, controlling them like a marionette.",
+   "spoiler_chapter": 690
+  },
+  {
+   "slug": "desert-spada",
+   "name": "Desert Spada",
+   "character_slug": "crocodile",
+   "style": "Suna Suna no Mi (Sand-Sand Fruit)",
+   "description": "Crocodile swings his arm to launch a crescent blade of compressed sand that cleaves through earth and stone.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "ground-death",
+   "name": "Ground Death / Sables",
+   "character_slug": "crocodile",
+   "style": "Suna Suna no Mi (Sand-Sand Fruit)",
+   "description": "His right hand drains all moisture from whatever it touches, withering living things and conjuring devastating sandstorms.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "desert-girasole",
+   "name": "Desert Girasole",
+   "character_slug": "crocodile",
+   "style": "Suna Suna no Mi (Sand-Sand Fruit)",
+   "description": "Crocodile turns a wide patch of ground into quicksand, swallowing everything in the area into a sinking pit.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "slave-arrow",
+   "name": "Slave Arrow",
+   "character_slug": "hancock",
+   "style": "Mero Mero no Mi (Love-Love Fruit)",
+   "description": "Boa Hancock blows a heart-shaped arrow of love energy at all who lust after her, petrifying them into stone.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "pistol-kiss",
+   "name": "Pistol Kiss",
+   "character_slug": "hancock",
+   "style": "Mero Mero no Mi (Love-Love Fruit)",
+   "description": "She fires solidified heart-shaped projectiles that turn anyone harboring desire toward her into stone.",
+   "spoiler_chapter": 0
+  },
+  {
+   "slug": "perfume-femur",
+   "name": "Perfume Femur",
+   "character_slug": "hancock",
+   "style": "Haki-enhanced kicks / Mero Mero no Mi",
+   "description": "Hancock delivers powerful Haki-clad kicks that can shatter petrified opponents and harm Logia users directly.",
+   "spoiler_chapter": 523
+  },
+  {
+   "slug": "kokuto-slash",
+   "name": "Kokuto Yoru Slash",
+   "character_slug": "mihawk",
+   "style": "Swordsmanship (Black Blade Yoru) / Haki",
+   "description": "Mihawk delivers a single flying air-slash from the black-blade Yoru massive enough to bisect a colossal frozen wave.",
+   "spoiler_chapter": 550
+  },
+  {
+   "slug": "mihawk-kuro-katana",
+   "name": "Black-Blade Precision Slash",
+   "character_slug": "mihawk",
+   "style": "Swordsmanship (Black Blade) / Busoshoku Haki",
+   "description": "He concentrates Haki to turn his blade black, cutting through steel and Haki-armor with effortless precision.",
+   "spoiler_chapter": 957
+  },
+  {
+   "slug": "yasakani-no-magatama",
+   "name": "Yasakani no Magatama",
+   "character_slug": "kizaru",
+   "style": "Pika Pika no Mi (Glint-Glint Fruit)",
+   "description": "Kizaru fires a barrage of light-speed energy beams shaped like jewels, riddling a wide area with piercing shots.",
+   "spoiler_chapter": 552
+  },
+  {
+   "slug": "ama-no-murakumo",
+   "name": "Ama no Murakumo",
+   "character_slug": "kizaru",
+   "style": "Pika Pika no Mi (Glint-Glint Fruit)",
+   "description": "He forges a blade of light and slashes with light-speed strikes that cleave clean through targets.",
+   "spoiler_chapter": 513
+  },
+  {
+   "slug": "yata-no-kagami",
+   "name": "Yata no Kagami",
+   "character_slug": "kizaru",
+   "style": "Pika Pika no Mi (Glint-Glint Fruit)",
+   "description": "Kizaru turns his body into light to travel and reflect at lightspeed, kicking foes via mirror-like redirection.",
+   "spoiler_chapter": 512
+  },
+  {
+   "slug": "dai-funka",
+   "name": "Dai Funka (Great Eruption)",
+   "character_slug": "sakazuki",
+   "style": "Magu Magu no Mi (Magma-Magma Fruit)",
+   "description": "Akainu throws a fist of molten magma that erupts into a massive volcanic blast on impact.",
+   "spoiler_chapter": 553
+  },
+  {
+   "slug": "ryusei-kazan",
+   "name": "Ryusei Kazan (Meteor Volcano)",
+   "character_slug": "sakazuki",
+   "style": "Magu Magu no Mi (Magma-Magma Fruit)",
+   "description": "He launches a storm of magma fists into the sky that rain down as a barrage of meteoric volcanic bombs.",
+   "spoiler_chapter": 556
+  },
+  {
+   "slug": "inugami-guren",
+   "name": "Inugami Guren (Hound Blaze)",
+   "character_slug": "sakazuki",
+   "style": "Magu Magu no Mi (Magma-Magma Fruit)",
+   "description": "Akainu forms a magma hound that lunges and burns through his target with searing molten force.",
+   "spoiler_chapter": 579
+  },
+  {
+   "slug": "ice-age",
+   "name": "Ice Age",
+   "character_slug": "kuzan",
+   "style": "Hie Hie no Mi (Ice-Ice Fruit)",
+   "description": "Aokiji freezes an entire stretch of ocean solid in an instant, locking everything on the surface in ice.",
+   "spoiler_chapter": 319
+  },
+  {
+   "slug": "ice-saber",
+   "name": "Ice Saber",
+   "character_slug": "kuzan",
+   "style": "Hie Hie no Mi (Ice-Ice Fruit)",
+   "description": "He forms a sword of ice and slashes opponents, freezing whatever the blade touches on contact.",
+   "spoiler_chapter": 320
+  },
+  {
+   "slug": "ice-time",
+   "name": "Ice Time",
+   "character_slug": "kuzan",
+   "style": "Hie Hie no Mi (Ice-Ice Fruit)",
+   "description": "Aokiji grabs a target and freezes them completely into a solid block of ice through direct contact.",
+   "spoiler_chapter": 320
+  },
+  {
+   "slug": "gravity-blade",
+   "name": "Gravity Blade: Raging Tiger",
+   "character_slug": "fujitora",
+   "style": "Zushi Zushi no Mi (Press-Press Fruit) / Swordsmanship",
+   "description": "Fujitora swings his cane-sword to unleash a gravity-charged slash that crushes and flattens enemies into the ground.",
+   "spoiler_chapter": 726
+  },
+  {
+   "slug": "meteor-summon",
+   "name": "Meteor Summon (Gravity Pull)",
+   "character_slug": "fujitora",
+   "style": "Zushi Zushi no Mi (Press-Press Fruit)",
+   "description": "He raises his blade to pull a flaming meteor down from the sky, smashing it into the battlefield.",
+   "spoiler_chapter": 726
+  },
+  {
+   "slug": "galaxy-impact",
+   "name": "Galaxy Impact (Gankou)",
+   "character_slug": "garp",
+   "style": "Marine Haki / Busoshoku Haki fist",
+   "description": "Garp hurls a cannonball-sized Haki-hardened punch with such force it is described as rivaling cannon fire.",
+   "spoiler_chapter": 1080
+  },
+  {
+   "slug": "garp-fist-of-love",
+   "name": "Genkotsu (Fist of Love)",
+   "character_slug": "garp",
+   "style": "Busoshoku Haki / raw strength",
+   "description": "Garp delivers a bone-crunching Haki-infused knuckle to the skull, a blow that downed even pirate captains.",
+   "spoiler_chapter": 92
+  },
+  {
+   "slug": "el-thor",
+   "name": "El Thor",
+   "character_slug": "enel",
+   "style": "Goro Goro no Mi (Rumble-Rumble Fruit)",
+   "description": "Enel calls down a massive pillar of lightning from the heavens to incinerate a target from above.",
+   "spoiler_chapter": 280
+  },
+  {
+   "slug": "mamaragan",
+   "name": "Mamaragan (Two Million Volt Vari)",
+   "character_slug": "enel",
+   "style": "Goro Goro no Mi (Rumble-Rumble Fruit)",
+   "description": "He blankets an entire area with a colossal thunderstorm, raining millions of volts of lightning down on everything.",
+   "spoiler_chapter": 295
+  },
+  {
+   "slug": "sango",
+   "name": "Sango (Judgment lightning thrust)",
+   "character_slug": "enel",
+   "style": "Goro Goro no Mi (Rumble-Rumble Fruit)",
+   "description": "Enel channels lightning into a focused spear-thrust through his golden staff to skewer an enemy.",
+   "spoiler_chapter": 280
+  },
+  {
+   "slug": "rokuogan",
+   "name": "Rokuogan",
+   "character_slug": "lucci",
+   "style": "Rokushiki (Six Powers) ultimate",
+   "description": "Lucci unleashes the secret sixth-style shockwave from his fists at point-blank range, devastating the target's insides.",
+   "spoiler_chapter": 418
+  },
+  {
+   "slug": "shigan",
+   "name": "Shigan (Finger Pistol)",
+   "character_slug": "lucci",
+   "style": "Rokushiki (Six Powers)",
+   "description": "He jabs a fingertip into the enemy at bullet speed, punching a gunshot-like hole through flesh.",
+   "spoiler_chapter": 347
+  },
+  {
+   "slug": "lucci-leopard-rampage",
+   "name": "Sai Dai Rin: Rokuogan (Leopard form)",
+   "character_slug": "lucci",
+   "style": "Neko Neko no Mi, Model: Leopard / Rokushiki",
+   "description": "In awakened leopard-man form he amplifies Rokuogan into a far larger devastating Haki-backed shockwave.",
+   "spoiler_chapter": 1023
+  },
+  {
+   "slug": "venom-demon",
+   "name": "Hell's Judgment / Venom Demon",
+   "character_slug": "magellan",
+   "style": "Doku Doku no Mi (Venom-Venom Fruit)",
+   "description": "Magellan conjures a colossal demon of accumulated poison that floods and dissolves everything in its toxic path.",
+   "spoiler_chapter": 531
+  },
+  {
+   "slug": "kinjite",
+   "name": "Kinjite (Forbidden Hand)",
+   "character_slug": "magellan",
+   "style": "Doku Doku no Mi (Venom-Venom Fruit)",
+   "description": "He coats his hand in deadly poison and grabs the enemy, inflicting a spreading, lethal poisoning on contact.",
+   "spoiler_chapter": 533
+  },
+  {
+   "slug": "doku-fugu",
+   "name": "Doku Fugu (Poison Pufferfish)",
+   "character_slug": "magellan",
+   "style": "Doku Doku no Mi (Venom-Venom Fruit)",
+   "description": "Magellan inflates and launches a giant ball of corrosive poison that explodes over a wide area.",
+   "spoiler_chapter": 531
+  }
+ ],
+ "cover_stories": [
+  {
+   "slug": "diary-of-koby-meppo",
+   "title": "Diary of Koby-Meppo",
+   "featured": "Koby, Helmeppo, Monkey D. Garp",
+   "chapter_span": "Ch. 88-119 (approx)",
+   "summary": "Koby and Helmeppo enlist as Marine chore boys under Vice Admiral Garp, training and bonding as they rise from the bottom of the ranks.",
+   "significance": "Established Koby and Helmeppo's careers as Marines and revealed Garp as their mentor; both return at Marineford and later as a Marine captain and SWORD member.",
+   "order_index": 1,
+   "spoiler_chapter": 119
+  },
+  {
+   "slug": "wapols-omnivorous-hurrah",
+   "title": "Wapol's Omnivorous Hurrah",
+   "featured": "Wapol, Chess, Kuromarimo",
+   "chapter_span": "Ch. 132-152 (approx)",
+   "summary": "The deposed King Wapol drifts to a foreign country penniless before accidentally inventing a wildly successful toy and rebuilding a fortune.",
+   "significance": "Showed Wapol becoming a wealthy toy-company magnate, explaining his lavish reappearance as a guest king at the Levely (Reverie).",
+   "order_index": 2,
+   "spoiler_chapter": 152
+  },
+  {
+   "slug": "jangos-dance-paradise",
+   "title": "Jango's Dance Paradise",
+   "featured": "Jango, Fullbody, Hina",
+   "chapter_span": "Ch. 154-179 (approx)",
+   "summary": "The hypnotist Jango and former officer Fullbody bumble their way into the Marines and end up serving under Captain Hina.",
+   "significance": "Explained how Jango and Fullbody joined the Marines, with both later seen among Hina's subordinates in the main story.",
+   "order_index": 3,
+   "spoiler_chapter": 179
+  },
+  {
+   "slug": "hatchans-sea-floor-stroll",
+   "title": "Hatchan's Sea-Floor Stroll",
+   "featured": "Hatchan, Camie, Pappag",
+   "chapter_span": "Ch. 182-227 (approx)",
+   "summary": "The reformed Arlong-crew octopus Hatchan opens a takoyaki stall and travels the sea floor with the mermaid Camie and starfish Pappag.",
+   "significance": "Reintroduced Hatchan as a friendly takoyaki cook and set up Camie and Pappag, who all become key allies guiding the Straw Hats through the Sabaody Archipelago / Fishman arc.",
+   "order_index": 4,
+   "spoiler_chapter": 227
+  },
+  {
+   "slug": "gedatsus-accidental-blue-sea-tour",
+   "title": "Gedatsu's Accidental Blue-Sea Tour",
+   "featured": "Gedatsu, Wyper, Kamakiri",
+   "chapter_span": "Ch. 229-251 (approx)",
+   "summary": "The forgetful Skypiean priest Gedatsu accidentally falls down to the Blue Sea and stumbles through life on the surface.",
+   "significance": "A comedic epilogue to the Skypiea arc showing the fates of Enel's former priests adjusting to life below the clouds.",
+   "order_index": 5,
+   "spoiler_chapter": 251
+  },
+  {
+   "slug": "miss-goldenweek-operation-meet-baroque-works",
+   "title": "Miss Goldenweek's \"Operation: Meet Baroque Works\"",
+   "featured": "Miss Goldenweek, Mr. 5, Miss Valentine, Mr. 3",
+   "chapter_span": "Ch. 254-302 (approx)",
+   "summary": "Miss Goldenweek leads a jailbreak to rescue the captured former Baroque Works agents as they evade the Marines.",
+   "significance": "Wrapped up the fates of the lower Baroque Works officers after Crocodile's defeat; several reappear briefly in later arcs.",
+   "order_index": 6,
+   "spoiler_chapter": 302
+  },
+  {
+   "slug": "enels-great-space-operations",
+   "title": "Enel's Great Space Operations",
+   "featured": "Enel, Spacey, Spaceys",
+   "chapter_span": "Ch. 304-430 (approx)",
+   "summary": "Enel rides his ark Maxim to the Moon, where he revives automaton Spacey robots and uncovers murals of an ancient civilization that once lived there.",
+   "significance": "Delivered major worldbuilding lore: the ancient Moon civilization (Birka) descending to the Blue Sea, tying into the origins of Skypieans, Shandians, and Birkans.",
+   "order_index": 7,
+   "spoiler_chapter": 430
+  },
+  {
+   "slug": "cp9s-independent-report",
+   "title": "CP9's Independent Report",
+   "featured": "Rob Lucci, Kaku, Jabra, Blueno, Kalifa",
+   "chapter_span": "Ch. 489-505 (approx)",
+   "summary": "The defeated CP9 agents recover from Enies Lobby, go rogue from the government, and fight their way out of trouble before parting ways.",
+   "significance": "Showed CP9 surviving and abandoning the government; Lucci and several members later return as part of CP0 in Dressrosa and Wano.",
+   "order_index": 8,
+   "spoiler_chapter": 505
+  },
+  {
+   "slug": "solo-journey-of-jinbe",
+   "title": "Solo Journey of Jinbe / The Sun Pirates",
+   "featured": "Jinbe, Aladine, Wadatsumi",
+   "chapter_span": "Ch. 528-532 (approx)",
+   "summary": "A short cover series following Jinbe and the Sun Pirates around the time of the Whitebeard War and its aftermath.",
+   "significance": "Bridged Jinbe's movements between Marineford and the Fishman Island arc, foreshadowing his eventual path to joining the Straw Hats.",
+   "order_index": 9,
+   "spoiler_chapter": 532
+  },
+  {
+   "slug": "caribous-kehihihihi-in-the-new-world",
+   "title": "Caribou's Kehihihihi in the New World",
+   "featured": "Caribou, Coribou, Pekoms, Tamago",
+   "chapter_span": "Ch. 595-625 (approx)",
+   "summary": "The captured Logia swamp-man Caribou escapes the Straw Hats and blunders around the New World, clashing with Big Mom's crew and others.",
+   "significance": "Teased New World powers ahead of the timeskip's later arcs, introducing Big Mom's pirates Pekoms and Tamago who become major Whole Cake Island figures.",
+   "order_index": 10,
+   "spoiler_chapter": 625
+  },
+  {
+   "slug": "from-the-decks-of-the-world",
+   "title": "From the Decks of the World: The 500,000,000 Man Arc",
+   "featured": "Monkey D. Dragon, Sabo, Koala, Vivi, Wapol",
+   "chapter_span": "Ch. 904-963 (approx)",
+   "summary": "A sweeping cover series following characters worldwide around the Levely (Reverie), centering on the Revolutionary Army and the gathering of kings.",
+   "significance": "Delivered huge canon reveals including Sabo's clash at Mary Geoise, the disappearance of Vivi and Wapol, the empty throne, and the Revolutionaries declaring war on the Celestial Dragons.",
+   "order_index": 11,
+   "spoiler_chapter": 963
+  },
+  {
+   "slug": "stelly-goa-kingdom",
+   "title": "Stelly: The World's Most Heinous Potential",
+   "featured": "Stelly, Sterry, Goa Kingdom nobles",
+   "chapter_span": "Ch. 956-960 (approx)",
+   "summary": "A cover mini-story revealing the rise of Sabo's adoptive brother Stelly to the throne of the Goa Kingdom and his cruelty as king.",
+   "significance": "Expanded the backstory of Sabo's noble family and Goa Kingdom, framing Stelly as a corrupt monarch attending the Levely.",
+   "order_index": 12,
+   "spoiler_chapter": 960
+  },
+  {
+   "slug": "buggys-delivery-cross-guild",
+   "title": "Buggy's Delivery / The Rise of Cross Guild",
+   "featured": "Buggy, Crocodile, Dracule Mihawk, Galdino",
+   "chapter_span": "Ch. 1058-1082 (approx)",
+   "summary": "A cover series chronicling the founding and operations of Cross Guild, the bounty-hunting organization Buggy fronts alongside Crocodile and Mihawk.",
+   "significance": "Fleshed out the post-Wano Cross Guild that arose after the Warlord system's abolition, with Buggy becoming an Emperor-level figure and the guild putting bounties on Marines.",
+   "order_index": 13,
+   "spoiler_chapter": 1082
+  }
+ ]
+}

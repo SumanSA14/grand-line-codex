@@ -1,0 +1,72 @@
+[
+ {
+  "slug": "thousand-sunny",
+  "name": "Thousand Sunny",
+  "crew": "Straw Hat Pirates",
+  "blurb": "Built by Franky from the legendary Adam Wood — the Straw Hats' brig sloop with a lion figurehead and a cola-powered Coup de Burst.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/b/b1/Thousand_Sunny_Infobox.png/revision/latest?cb=20220904012119"
+ },
+ {
+  "slug": "going-merry",
+  "name": "Going Merry",
+  "crew": "Straw Hat Pirates",
+  "blurb": "The Straw Hats' beloved first ship: a caravel with a ram's-head prow and a spirit (Klabautermann) all its own.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/4/41/Going_Merry_Infobox.png/revision/latest?cb=20240731210147"
+ },
+ {
+  "slug": "oro-jackson",
+  "name": "Oro Jackson",
+  "crew": "Roger Pirates",
+  "blurb": "The ship of the Pirate King, crafted by the master shipwright Tom — the only vessel ever to reach Laugh Tale.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/9/9b/Oro_Jackson_Infobox.png/revision/latest?cb=20250207230706"
+ },
+ {
+  "slug": "moby-dick",
+  "name": "Moby Dick",
+  "crew": "Whitebeard Pirates",
+  "blurb": "Whitebeard's mighty whale-shaped flagship, carrying the strongest crew on the seas.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/a/a1/Moby_Dick_Infobox.png/revision/latest?cb=20230520062809"
+ },
+ {
+  "slug": "red-force",
+  "name": "Red Force",
+  "crew": "Red Hair Pirates",
+  "blurb": "Shanks's flagship, prowling the New World under the banner of the Red Hair Pirates.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/2/27/Red_Force_Infobox.png/revision/latest?cb=20240716061311"
+ },
+ {
+  "slug": "polar-tang",
+  "name": "Polar Tang",
+  "crew": "Heart Pirates",
+  "blurb": "Trafalgar Law's yellow submarine — it dives where no other pirate ship can follow.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/f/f3/Polar_Tang_Infobox.png/revision/latest?cb=20220830044659"
+ },
+ {
+  "slug": "queen-mama-chanter",
+  "name": "Queen Mama Chanter",
+  "crew": "Big Mom Pirates",
+  "blurb": "Big Mom's colossal living flagship, powered by soul-infused homies.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/4/4a/Queen_Mama_Chanter_Infobox.png/revision/latest?cb=20260205153722"
+ },
+ {
+  "slug": "striker",
+  "name": "Striker",
+  "crew": "Whitebeard Pirates",
+  "blurb": "Ace's one-man boat, propelled across the waves by the flames of his Mera Mera no Mi.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/4/41/Striker_Infobox.png/revision/latest?cb=20230617124544"
+ },
+ {
+  "slug": "baratie",
+  "name": "Baratie",
+  "crew": "Cooks",
+  "blurb": "The famous floating sea-restaurant where Sanji trained under 'Red-Leg' Zeff.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/e/eb/Baratie_Infobox.png/revision/latest?cb=20191105160432"
+ },
+ {
+  "slug": "sexy-foxy",
+  "name": "Sexy Foxy",
+  "crew": "Foxy Pirates",
+  "blurb": "Foxy the Silver Fox's gaudy, fox-headed flagship.",
+  "image_url": "https://static.wikia.nocookie.net/onepiece/images/8/81/Sexy_Foxy_Infobox.png/revision/latest?cb=20260322184627"
+ }
+]

@@ -1,0 +1,18 @@
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+backend/codex.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+*.log
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# TS build cache
+*.tsbuildinfo
